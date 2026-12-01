@@ -28,7 +28,7 @@ class Solution:
         
 
         factor = set(factors)
-        print(factor)
+        
         flag = True
         for j in factor :
             if j>5:
