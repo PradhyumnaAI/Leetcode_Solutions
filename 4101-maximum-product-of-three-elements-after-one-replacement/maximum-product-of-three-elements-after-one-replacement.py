@@ -1,19 +1,18 @@
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
         
-        n = len(nums)
-        positive_nums = [abs(x) for x in nums]
-        positive_nums.sort()
-        minimum = 10**5
-        prod = 1
-        for i in range (n-1,n-3,-1):
-            prod *= positive_nums[i]
+        max1 = 0
+        max2 = 0
         
-        prod *= minimum
-
-        return prod
-            
-
+        for x in nums:
+            val = abs(x)
+            if val > max1:
+                max2 = max1
+                max1 = val
+            elif val > max2:
+                max2 = val
+                
+        return max1 * max2 * (10 ** 5)
 
             
 
