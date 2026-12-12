@@ -11,7 +11,7 @@ class Solution:
         
         prod *= minimum
 
-        return abs(prod)
+        return prod
             
 
 
